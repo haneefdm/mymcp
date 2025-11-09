@@ -2,6 +2,10 @@
 
 This is a Typescript sample for an MCP Server
 
+<a href="https://glama.ai/mcp/servers/@haneefdm/mymcp">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@haneefdm/mymcp/badge" alt="TypeScript Sample Server MCP server" />
+</a>
+
 Here's a tool creation example:
 
 ```typescript
